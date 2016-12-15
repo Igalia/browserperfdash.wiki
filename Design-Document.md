@@ -216,9 +216,9 @@ In this POST request the bot would include the following information as post par
 
 * bot_id
 * bot_password
-* browser_name: string identifyng the browser.
+* browser_id: string identifying the browser.
 * browser_version: a number or string.
-* test_name: short name identifiyng the test.
+* test_name: short name identifying the test.
 * test_version: a number or string.
 * test_data -> the json_file with the data itself
 
