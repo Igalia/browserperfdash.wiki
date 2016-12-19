@@ -330,6 +330,19 @@ Check the attached file speedometerexample.result that contains the above exampl
 
 ./read-json-results -print-results-text speedometerexample.result
 
+```pre
+$ ./read-json-results  -print-results-text speedometerexample.result 
+SpeedometerExample:Score: 142.000pt stdev=0.7%
+                  :Time:Total: 674.220ms stdev=9.8%
+                  AngularJS-TodoMVC:Time:Total: 674.220ms stdev=9.8%
+                                   Adding100Items:Time:Total: 217.810ms stdev=2.9%
+                                                 Async:Time: 11.250ms stdev=17.4%
+                                                 Sync:Time: 206.560ms stdev=2.9%
+                                   Adding200Items:Time:Total: 456.410ms stdev=13.6%
+                                                 Async:Time: 27.250ms stdev=39.6%
+                                                 Sync:Time: 429.160ms stdev=12.3%
+
+```
 
 I have attached more json files, this time real ones generated on the bots
 that you can run use as input to start programming the application.
