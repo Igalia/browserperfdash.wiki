@@ -128,7 +128,7 @@ The admin interface would have this functionalities / menus:
      of the ones disabled.
 
 
- * Manage tests:
+* Manage tests:
 
   * Add new test:
    - test_id:    string identifiyng the browser. Must be unique.
