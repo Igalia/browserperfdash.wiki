@@ -142,7 +142,6 @@ The admin interface would have this functionalities / menus:
    - Drop-down menu: the admin can disable any of the browsers available or enable back any
      of the ones disabled.
 
-
  * Show bot report logs:
 
    * Will show a simple logfile containing debug information about the recent reports received.
