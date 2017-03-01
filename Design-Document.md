@@ -353,9 +353,7 @@ process them.
 Frontend
 --------
 
-Raw performance numbers
-~~~~~~~~~~~~~~~~~~~~~~~
-
+* Raw performance numbers
 
 We will show a table that shows the biggests regressions or improvements
 on the last days.
@@ -379,20 +377,19 @@ Something similar to this: https://chromeperf.appspot.com but different
 as we will support data from multiple browsers, platforms, etc.
 
 
-Performance graphs
-~~~~~~~~~~~~~~~~~~
+* Performance graphs
 
 Here the user should be able to plot a graph for a given test.
 
 The user can select how many data together wants to plot.
 
-For example:
+Some examples:
 
- - Plot a graph for Time:SpeedometerExample/AngularJS-TodoMVC/Adding100Items/Async with 1 line for chrome browser on bot raspberry-pi3.
- - Plot a graph for Time:SpeedometerExample/AngularJS-TodoMVC/Adding100Items/Async with n lines for chrome browser on all the n bots that have results for this test for chrome.
- - Plot a graph for Time:SpeedometerExample/AngularJS-TodoMVC/Adding100Items/Async with n+z lines for the the chrome browsers above plus all the z firex ones.
- - Plot a graph for Score:SpeedometerExample with data from browser firefox on GPU Intel
- - Plot a graph for Time-aggregated:SpeedometerExample with data from browser minibrowser-gtk on platform linux-x11.
+ * Plot a graph for Time:SpeedometerExample/AngularJS-TodoMVC/Adding100Items/Async with 1 line for chrome browser on bot raspberry-pi3.
+ * Plot a graph for Time:SpeedometerExample/AngularJS-TodoMVC/Adding100Items/Async with n lines for chrome browser on all the n bots that have results for this test for chrome.
+ * Plot a graph for Time:SpeedometerExample/AngularJS-TodoMVC/Adding100Items/Async with n+z lines for the the chrome browsers above plus all the z firex ones.
+ * Plot a graph for Score:SpeedometerExample with data from browser firefox on GPU Intel
+ * Plot a graph for Time-aggregated:SpeedometerExample with data from browser minibrowser-gtk on platform linux-x11.
 
 
 The x-axes of the graph will be the time (date on which the result was produced)
