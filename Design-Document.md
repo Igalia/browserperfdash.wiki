@@ -353,10 +353,9 @@ process them.
 Frontend
 --------
 
-* Raw performance numbers
+## Improvements / Regressions tables.
 
-We will show a table that shows the biggests regressions or improvements
-on the last days.
+We will show a table that shows the biggests regressions or improvements on the last days.
 
 The user should be able to select the data to show:
 
@@ -368,16 +367,14 @@ The user should be able to select the data to show:
  * Bot: filter the data to show only the one coming from one of the bots or not.
 
 
-For the raw performance number we will ignore the aggreated values.
-That is: those that were calculated by aggregating values from subtests.
+For the raw performance number we will ignore the aggregated values. That is: those that were calculated by aggregating values from subtests.
 
 The input data for generating this table will filter any aggregated value.
 
-Something similar to this: https://chromeperf.appspot.com but different
-as we will support data from multiple browsers, platforms, etc.
+Something similar to this: https://chromeperf.appspot.com but different as we will support data from multiple browsers, platforms, etc.
 
 
-* Performance graphs
+## Performance graphs
 
 Here the user should be able to plot a graph for a given test.
 
@@ -392,20 +389,22 @@ Some examples:
  * Plot a graph for Time-aggregated:SpeedometerExample with data from browser minibrowser-gtk on platform linux-x11.
 
 
-The x-axes of the graph will be the time (date on which the result was produced)
-The y-axes of the graph will be tha values for the metric.
+About the data on the graphs:
+* The x-axes of the graph will be the time (date on which the result was produced)
+* The y-axes of the graph will be the values for the metric.
 
 
+Notes:
 
-For the performance graphs we allow to show the aggregated values.
-We will plot this values differently (perhaps using ... dots instead of ___ lines)
-so its easy to identify that is an aggregated value.
+* For the performance graphs we allow to show the aggregated values.
+  * We will plot this values differently (perhaps using ... dots instead of ___ lines) so its easy to identify that is an aggregated value.
 
 
 Examples of browser performance related graphs:
-https://arewefastyet.com/
-https://chromeperf.appspot.com/report
-https://perf.webkit.org/
+
+* https://arewefastyet.com/
+* https://chromeperf.appspot.com/report
+* https://perf.webkit.org/
 
 
 
